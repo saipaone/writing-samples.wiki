@@ -8,7 +8,7 @@
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
-![]( "C:\Users\saipa\Desktop\concept-of-work-and-life-balance.jpg")
+![an image of a man](  )
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 ## Heading 2
